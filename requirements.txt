@@ -1,0 +1,29 @@
+# MedSAM2 API Server – Python dependencies
+
+# Web framework
+flask>=3.0
+flask-cors>=4.0
+
+# Numerical / scientific
+numpy>=1.26
+
+# Deep learning (CUDA build is installed separately in Docker)
+# Install manually with:
+#   pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu124
+torch>=2.1
+torchvision>=0.16
+
+# DICOM parsing
+pydicom>=2.4
+
+# Image processing
+Pillow>=10.0
+
+# Production WSGI server
+gunicorn>=21.0
+
+# Hugging Face Hub (for automatic checkpoint download)
+huggingface_hub>=0.23
+
+# MedSAM2 package – installed from source in Dockerfile
+# git+https://github.com/bowang-lab/MedSAM2.git
